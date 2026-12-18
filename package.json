@@ -23,7 +23,7 @@
     "openapi-typescript": "^7.13.0",
     "typescript": "^7.0.2",
     "vite": "^8.3.0",
-    "vitest": "^5.0.1"
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=24"
@@ -35,7 +35,7 @@
     }
   },
   "dependencies": {
-    "@scure/bip39": "^2.3.0"
+    "@scure/bip39": "^2.5.0"
   },
   "keywords": [
     "comments",
