@@ -35,7 +35,7 @@
     }
   },
   "dependencies": {
-    "@scure/bip39": "^2.3.0"
+    "@scure/bip39": "^2.5.0"
   },
   "keywords": [
     "comments",
