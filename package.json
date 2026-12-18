@@ -15,8 +15,8 @@
     "prepare": "echo 'no husky'"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.11",
-    "@types/node": "^26.6.2",
+    "@biomejs/biome": "^2.5.14",
+    "@types/node": "^26.6.12",
     "happy-dom": "^21.0.4",
     "lit": "^3.3.3",
     "msw": "^2.15.0",
